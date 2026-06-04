@@ -1,0 +1,65 @@
+# Игнорируем системные и временные файлы
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+
+# Автоматически генерируемые файлы для поддержки больших проектов
+# (если вы не используете Unity Accelerator, их можно игнорировать)
+[Mm]emoryCaptures/
+
+# Пользовательские настройки редактора (кэш, профили)
+[Uu]serSettings/
+[Mm]etadata/
+
+# Файлы проекта и решения Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+
+# Файлы автогенерации для Visual Studio Code
+.vscode/
+
+# Файлы автогенерации для JetBrains Rider
+.idea/
+*.sln.iml
+
+# Автосохранение (Autosave) Unity
+Autosave/
+
+# Файлы, специфичные для ОС
+.DS_Store
+Thumbs.db
+
+# Файлы, специфичные для Unity Package Manager (UPM)
+Packages/manifest.json # Этот файл нужно добавить в репозиторий (см. ниже)
+Packages/packages-lock.json # Этот файл нужно игнорировать
+
+# Игнорируем все в папке Library, кроме PackageManagerDuxLibrary (если используется)
+!/Library/PackageManagerDuxLibrary/
+
+# Игнорируем все в папке Logs, кроме редактора (опционально)
+!/Logs/Editor.log
+
+# Игнорируем бинарные файлы из папки Assets, но оставляем метаданные (.meta)
+/Assets/**/*.dll
+/Assets/**/*.pdb
+/Assets/**/*.aar
+/Assets/**/*.jar
+/Assets/**/*.bundle
+
+# ВАЖНО: Не игнорируйте сами файлы .meta в папке Assets!
+# Это приведет к потере связей между файлами. Следующая строка закомментирована.
+# /Assets/**/.meta
+
+# Локальные файлы настроек Unity (не синхронизируются)
+ProjectSettings/ProjectVersion.txt
+
+# Локальные профили пост-процессинга билда
+Library/ProfileData/

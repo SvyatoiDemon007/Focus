@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/register_vhod.unity
+    guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: 401bf724c9d103e41830299d0e8abe08
+  - enabled: 1
+    path: Assets/Scenes/Glavnaya.unity
+    guid: 9ff5a66a98038f1428cfb1f00f89d503
+  - enabled: 1
+    path: Assets/Scenes/Magathin-profil.unity
+    guid: 4a6dd01e175a23c4f83f42470655ddd4
+  - enabled: 1
+    path: Assets/Scenes/sozdanie_komnati.unity
+    guid: 5a18b0d646e87e54ca156f69f23fd726
+  - enabled: 1
+    path: Assets/Scenes/vhod_komnata.unity
+    guid: e1f1573de0432df409e7a1485e5d1683
+  - enabled: 1
+    path: Assets/Scenes/Osnova.unity
+    guid: 43d2e8c3d85bdbd40ba224fb575693ba
+  - enabled: 1
+    path: Assets/Scenes/komnata.unity
+    guid: eb383b59a545f1e449474ee61bc5bcb3
+  - enabled: 1
+    path: Assets/Scenes/komnata-2.unity
+    guid: dec2cf274f3e02f4a80ab7c5bb9dd2eb
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: d46cde12d13efc8499bf5064cd40a289, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 3b1f673a803762642848419cf2e5b240, type: 2}
